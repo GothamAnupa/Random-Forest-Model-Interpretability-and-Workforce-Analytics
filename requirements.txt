@@ -1,5 +1,7 @@
 streamlit>=1.49
-scikit-learn>=1.5
+# model.joblib was pickled with scikit-learn 1.9.1; other versions can't load it.
+# If you retrain with a different version, update this pin to match.
+scikit-learn==1.9.1
 pandas>=2.2
 numpy>=1.26
 joblib>=1.4
